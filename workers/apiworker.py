@@ -1,6 +1,6 @@
-# Nama: [Nama Anda]
-# NIM: [NIM Anda]
-# Kelas: [Kelas Anda]
+# Nama: Syazwani
+# NIM: F1D02310140
+# Kelas: D
 
 from PySide6.QtCore import QObject, Signal
 from services.apiservice import ApiService
